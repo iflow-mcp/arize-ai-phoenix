@@ -1,0 +1,1 @@
+{"version":3,"file":"promisifyResult.js","sourceRoot":"","sources":["../../../src/utils/promisifyResult.ts"],"names":[],"mappings":"AAAA;;;GAGG;AACH,MAAM,UAAU,eAAe,CAAI,MAAS;IAC1C,IAAI,MAAM,YAAY,OAAO,EAAE,CAAC;QAC9B,OAAO,MAAyD,CAAC;IACnE,CAAC;IAED,OAAO,OAAO,CAAC,OAAO,CAAC,MAAM,CAEf,CAAC;AACjB,CAAC"}

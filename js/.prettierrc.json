@@ -1,1 +1,3 @@
-../app/.prettierrc.json
+{
+  "trailingComma": "es5"
+}

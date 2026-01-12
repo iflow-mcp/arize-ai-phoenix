@@ -1,9 +1,9 @@
 {
-  "name": "@arizeai/phoenix-mcp",
+  "name": "@iflow-mcp/arize-ai_phoenix",
   "version": "2.3.2",
   "description": "A MCP server for Arize Phoenix",
   "bin": {
-    "@arizeai/phoenix-mcp": "./build/index.js"
+    "iflow-mcp-phoenix": "./build/index.js"
   },
   "type": "module",
   "scripts": {

@@ -1,0 +1,1 @@
+{"version":3,"file":"noopLogger.js","sourceRoot":"","sources":["../../../src/utils/noopLogger.ts"],"names":[],"mappings":";;;AAEA;;GAEG;AACU,QAAA,UAAU,GAAG;IACxB,IAAI,EAAE,GAAG,EAAE,CAAC,SAAS;IACrB,KAAK,EAAE,GAAG,EAAE,CAAC,SAAS;IACtB,GAAG,EAAE,GAAG,EAAE,CAAC,SAAS;CACJ,CAAC"}
